@@ -1,4 +1,5 @@
 ## Setup Raspberry Pi
+
 * Update Raspberry Pi
     - Let's update the pi just for good measures. Run the following from a terminal window
     - Configure ssl
@@ -29,23 +30,27 @@
       pi@raspberrypi dotnet --info
       ```
     - Additionally, if you get some errors running dotnet commands, you can check if you are missing any pre-requisites
-    - ```
+    - ```console
       pi@raspberrypi cd /opt/dotnet/
       pi@raspberrypi ldd dotnet
       ```
     - Any object that is not found means the dependency needs to be installed likely using apt-get
     - Run this command to further check for missing dependencies and be very sure you're not missing anything
-    - ```
+    - ```console
       pi@raspberrypi cd /opt/dotnet/
       Pi@raspberrypi ldd *.so
       pi@raspberrypi ldd *.so|grep -i "not found"
-     ```
+      ```
 
-## Thank you
+## Thank You's
 * Many thanks to the people who created the following resources as they were invaluable in figuring this out.
-    - https://www.youtube.com/watch?v=I6jcMTyugIk
-    - https://www.hanselman.com/blog/BuildingRunningAndTestingNETCoreAndASPNETCore21InDockerOnARaspberryPiARM32.aspx
-    - https://www.microsoft.com/net/download/linux-package-manager/ubuntu18-04/sdk-2.1.300-preview1
+    - Guy, Robot: https://www.youtube.com/watch?v=vPOS8eDtbzY&t=846s
+    - Jeremy Morgan: https://www.youtube.com/watch?v=I6jcMTyugIk
+    - Scott Hanselman: https://www.hanselman.com/blog/BuildingRunningAndTestingNETCoreAndASPNETCore21InDockerOnARaspberryPiARM32.aspx
+
+## Additional Resources
+* https://www.microsoft.com/net/download/
+    
 
 
 
