@@ -1,3 +1,18 @@
+# Configure Windows Machine for Development
+
+1. Download Visual Studio Community Edition or Visual Studio Code
+2. Install SQLite
+    - From the command line run the following
+    - ```console
+      choco install sqlite
+      ```
+    - SQLite Resources
+    - https://www.youtube.com/watch?time_continue=26&v=zOJWL3oXDO8
+    - https://www.youtube.com/watch?time_continue=26&v=zOJWL3oXDO8
+    - https://www.youtube.com/watch?v=QUUYJUgFndQ&t=45s
+3. Install DB Browser (to browser your SQLite database)
+4. Create New Database
+
 # Steps to Build
 
 1. Run Visual Studio 2017 (hopefully all you will need to is VS Code soon)
