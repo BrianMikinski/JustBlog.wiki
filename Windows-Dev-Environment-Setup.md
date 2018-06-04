@@ -10,6 +10,7 @@
     - https://www.youtube.com/watch?time_continue=26&v=zOJWL3oXDO8
     - https://www.youtube.com/watch?time_continue=26&v=zOJWL3oXDO8
     - https://www.youtube.com/watch?v=QUUYJUgFndQ&t=45s
+    - https://www.youtube.com/watch?v=wXEZZ2JT3-k
 3. Install DB Browser (to browser your SQLite database)
 4. Create New Database
 
