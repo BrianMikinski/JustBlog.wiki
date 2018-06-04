@@ -1,7 +1,7 @@
 # Configure Windows Machine for Development
 
 1. Download Visual Studio Community Edition or Visual Studio Code
-2. Install SQLite
+2. Install SQLite Configuration Resources
     - From the command line run the following
     - ```console
       choco install sqlite
