@@ -51,6 +51,11 @@
       Pi@raspberrypi ldd *.so
       pi@raspberrypi ldd *.so|grep -i "not found"
       ```
+4. SQLite Setup
+    - Install SQLite on your raspberry pi
+    - ```console
+      pi@raspberrypi sudo apt install sqlite
+      ```
 
 ## Thank You's
 * Many thanks to the people who created the following resources as they were invaluable in figuring this out.
