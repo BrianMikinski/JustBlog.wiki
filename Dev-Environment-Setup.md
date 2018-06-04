@@ -1,6 +1,6 @@
 # Steps to Build
 
-1. Run Visual Studio 2017
+1. Run Visual Studio 2017 (hopefully all you will need to is VS Code soon)
 2. Checkout source code from dev
 4. Create a database in __"(localdb)\ProjectsV13"__ called __"JustBlog"__
 5. Add a new sql server user login named __"JustBlogUser"__ with the password __"enter your own cool password"__.
