@@ -58,10 +58,20 @@
       ```
 
 ## Thank You's
-* Many thanks to the people who created the following resources as they were invaluable in figuring this out.
-    - Guy, Robot: https://www.youtube.com/watch?v=vPOS8eDtbzY&t=846s
-    - Jeremy Morgan: https://www.youtube.com/watch?v=I6jcMTyugIk
-    - Scott Hanselman: https://www.hanselman.com/blog/BuildingRunningAndTestingNETCoreAndASPNETCore21InDockerOnARaspberryPiARM32.aspx
+* Thanks to the following people whose previous work helped me piece this all together
+    - Guy, Robot
+        - https://www.youtube.com/watch?v=vPOS8eDtbzY&t=846s
+    - Jeremy Morgan
+        - https://www.youtube.com/watch?v=I6jcMTyugIk
+    - Scott Hanselman:
+        - https://www.hanselman.com/blog/BuildingRunningAndTestingNETCoreAndASPNETCore21InDockerOnARaspberryPiARM32.aspx
+        - https://www.hanselman.com/blog/BuildingVisualStudioCodeOnARaspberryPi3.aspx
+    - Dave the Engineer 👍 
+        - https://blogs.msdn.microsoft.com/david/2017/07/20/setting_up_raspian_and_dotnet_core_2_0_on_a_raspberry_pi/
+    - Digital Ocean
+        - https://www.youtube.com/watch?v=Jsmeh7q9Qv4
+    - Gamefromscratch
+        - https://www.youtube.com/watch?v=B-v58Yf07RE
 
 ## Additional Resources
 * https://www.microsoft.com/net/download/
