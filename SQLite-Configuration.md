@@ -16,4 +16,3 @@
     - ```console
       dotnet ef database update
       ```
-5.
