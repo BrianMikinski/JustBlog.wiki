@@ -3,10 +3,10 @@
 1. **Update Raspberry Pi**
     - Let's update the pi just for good measures. Run the following from a terminal window -
     - ```console
-      pi@raspberrypi sudo apt-get update**
+      pi@raspberrypi sudo apt-get update
       ```
     - ```console
-      pi@raspberrypi sudo apt-get upgrade**
+      pi@raspberrypi sudo apt-get upgrade
       ```
     - Configure SSH (if you want to be able to login to your pi remotely - **coming soon**)
     - Configure VNC (configure VNC to remote desktop into your pi - **coming soon**)
